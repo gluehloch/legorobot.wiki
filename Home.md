@@ -31,6 +31,10 @@ sudo apt-get dist-upgrade
 sudo apt-get update
 sudo apt-get install --only-upgrade python3-ev3dev
 ```
+### Abfrage der ev3dev Version
+```
+ev3dev-sysinfo -m
+```
 
 ### Kopieren einer Datei per SCP auf den Roboter (Beispiel):
 ```
